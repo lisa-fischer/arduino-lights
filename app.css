@@ -1,0 +1,60 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 480px;
+  margin: 1.5em auto;
+  padding: 0 1em;
+  color: #222;
+  background: #fafafa;
+}
+
+h1 { font-size: 1.4em; font-weight: 500; }
+h2 { font-size: 1em; font-weight: 500; color: #555; margin: 1.5em 0 0.6em; }
+
+button {
+  font-size: 1em;
+  padding: 0.5em 1em;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.effects { display: flex; flex-wrap: wrap; gap: 0.5em; }
+.effect.selected { background: #222; color: #fff; border-color: #222; }
+
+.colours { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6em; }
+.colour { position: relative; }
+.colour input[type=color] {
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: none;
+  cursor: pointer;
+}
+.colour .remove {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 0.9em;
+  line-height: 1;
+}
+.colour .remove:disabled { display: none; }
+
+.preview {
+  height: 18px;
+  margin-top: 1em;
+  border-radius: 9px;
+  border: 1px solid #ddd;
+}
+
+.slider { display: block; margin-top: 1.5em; color: #555; }
+.slider .value { float: right; font-variant-numeric: tabular-nums; }
+.slider input { display: block; width: 100%; margin-top: 0.4em; }
+
+.status { margin-top: 1.5em; font-size: 0.9em; color: #777; min-height: 1.2em; }
